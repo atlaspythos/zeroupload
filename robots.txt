@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Update this URL after deploying to Cloudflare Pages / GitHub Pages
-Sitemap: https://YOUR-DOMAIN-HERE/sitemap.xml
+Sitemap: https://atlaspythos.github.io/zeroupload/sitemap.xml
