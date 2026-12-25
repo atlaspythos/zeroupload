@@ -1,0 +1,367 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merge PDF Free Online — No Upload, Private PDF Combiner | ZeroUpload</title>
+  <meta name="description" content="Combine multiple PDF files into one document free in your browser. Zero uploads, no watermarks, no sign-up, and unlimited merges." />
+  <meta name="keywords" content="merge pdf free, combine pdf no upload, join pdf files online, private pdf merger, free pdf combiner" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Merge PDF Free Online — No Upload, Private PDF Combiner | ZeroUpload" />
+  <meta property="og:description" content="Combine multiple PDF files into one document free in your browser. Zero uploads, no watermarks, no sign-up, and unlimited merges." />
+  <meta property="og:type" content="website" />
+
+  <!-- Structured Data for Google SEO -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "ZeroUpload",
+      "description": "Free client-side PDF merger, splitter, image-to-PDF converter, and batch image compressor. 100% private with zero uploads.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+{
+    "@context":  "https://schema.org",
+    "mainEntity":  [
+                       {
+                           "acceptedAnswer":  {
+                                                  "text":  "No. ZeroUpload merges PDFs directly inside your browser memory using client-side JavaScript. Your files never leave your device.",
+                                                  "@type":  "Answer"
+                                              },
+                           "name":  "Are my PDFs uploaded to a server when merging?",
+                           "@type":  "Question"
+                       },
+                       {
+                           "acceptedAnswer":  {
+                                                  "text":  "There are no artificial limits, watermarks, or account sign-ups. Very large PDFs depend only on your device\u0027s available memory.",
+                                                  "@type":  "Answer"
+                                              },
+                           "name":  "Is there a file size limit or daily limit?",
+                           "@type":  "Question"
+                       },
+                       {
+                           "acceptedAnswer":  {
+                                                  "text":  "Yes. Add two or more PDFs and use the up and down arrow buttons to put them in the exact order you want before clicking Merge \u0026 Download PDF.",
+                                                  "@type":  "Answer"
+                                              },
+                           "name":  "Can I reorder PDFs before merging?",
+                           "@type":  "Question"
+                       }
+                   ],
+    "@type":  "FAQPage"
+}
+  </script>
+</head>
+<body data-default-tool="merge">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#merge" class="brand" aria-label="ZeroUpload home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span class="brand-text">Zero<span>Upload</span></span>
+      </a>
+
+      <div class="header-actions">
+        <span class="privacy-pill" title="All processing runs locally in your browser via Web APIs">
+          <span class="dot"></span> 100% Private · No Uploads
+        </span>
+        <a id="header-tip-btn" class="tip-btn" href="#" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+            <line x1="6" y1="2" x2="6" y2="4"/>
+            <line x1="10" y1="2" x2="10" y2="4"/>
+            <line x1="14" y1="2" x2="14" y2="4"/>
+          </svg>
+          <span id="header-tip-label">Buy me a coffee</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero">
+      <h1>Merge PDF files <span>without uploading</span> them.</h1>
+      <p class="hero-sub">Combine multiple PDFs into one clean document right in your browser—reorder pages, zero watermarks, unlimited and private.</p>
+    </section>
+
+    <!-- Tool Tabs -->
+    <nav class="tool-tabs" role="tablist" aria-label="File tools">
+      <button class="tool-tab active" role="tab" aria-selected="true" data-tool="merge">
+        <span class="tab-icon">📎</span> Merge PDF
+      </button>
+      <button class="tool-tab" role="tab" aria-selected="false" data-tool="split">
+        <span class="tab-icon">✂️</span> Split PDF
+      </button>
+      <button class="tool-tab" role="tab" aria-selected="false" data-tool="img2pdf">
+        <span class="tab-icon">🖼️</span> Images to PDF
+      </button>
+      <button class="tool-tab" role="tab" aria-selected="false" data-tool="compress">
+        <span class="tab-icon">⚡</span> Compress Images
+      </button>
+    </nav>
+
+    <!-- Tool Panel: Merge PDF -->
+    <section class="tool-panel active" id="panel-merge" role="tabpanel">
+      <div class="panel-header">
+        <h2>Merge PDF Files</h2>
+        <p>Combine multiple PDFs into one clean document. Drag rows or use arrows to reorder before merging.</p>
+      </div>
+
+      <div class="dropzone" id="drop-merge" tabindex="0" role="button" aria-label="Drop PDF files here or click to browse">
+        <input type="file" id="input-merge" accept="application/pdf,.pdf" multiple hidden />
+        <div class="drop-icon">📄</div>
+        <div class="drop-title">Drop PDF files here or <span>browse</span></div>
+        <div class="drop-hint">Select 2 or more PDFs · Stays 100% on your device</div>
+      </div>
+
+      <ul class="file-list" id="list-merge"></ul>
+
+      <div class="action-bar">
+        <div class="field-inline">
+          <label for="merge-filename">Output name</label>
+          <input type="text" id="merge-filename" value="merged.pdf" placeholder="merged.pdf" />
+        </div>
+        <div class="action-buttons">
+          <button class="btn btn-secondary" id="clear-merge" type="button" hidden>Clear</button>
+          <button class="btn btn-primary" id="run-merge" type="button" disabled>Merge &amp; Download PDF</button>
+        </div>
+      </div>
+      <div class="status-msg" id="status-merge" aria-live="polite"></div>
+    </section>
+
+    <!-- Tool Panel: Split PDF -->
+    <section class="tool-panel" id="panel-split" role="tabpanel">
+      <div class="panel-header">
+        <h2>Split or Extract PDF Pages</h2>
+        <p>Extract specific pages (like <code>1-3, 5, 8</code>) into a new PDF, or split out a single page range.</p>
+      </div>
+
+      <div class="dropzone" id="drop-split" tabindex="0" role="button" aria-label="Drop a PDF file here or click to browse">
+        <input type="file" id="input-split" accept="application/pdf,.pdf" hidden />
+        <div class="drop-icon">✂️</div>
+        <div class="drop-title">Drop one PDF file here or <span>browse</span></div>
+        <div class="drop-hint">Instant page count detection · Zero uploads</div>
+      </div>
+
+      <div class="split-info" id="split-info" hidden>
+        <div class="selected-file">
+          <strong id="split-file-name">document.pdf</strong>
+          <span class="badge" id="split-page-count">0 pages</span>
+          <button class="btn-link" id="clear-split" type="button">Change file</button>
+        </div>
+
+        <div class="options-grid">
+          <div class="field">
+            <label for="split-ranges">Pages to extract</label>
+            <input type="text" id="split-ranges" placeholder="e.g. 1-3, 5, 7-9" />
+            <small>Separate pages or ranges with commas. Leave blank to include all pages.</small>
+          </div>
+          <div class="field">
+            <label for="split-filename">Output name</label>
+            <input type="text" id="split-filename" value="extracted.pdf" placeholder="extracted.pdf" />
+            <small>Downloads directly to your computer.</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <div></div>
+        <div class="action-buttons">
+          <button class="btn btn-primary" id="run-split" type="button" disabled>Extract &amp; Download PDF</button>
+        </div>
+      </div>
+      <div class="status-msg" id="status-split" aria-live="polite"></div>
+    </section>
+
+    <!-- Tool Panel: Images to PDF -->
+    <section class="tool-panel" id="panel-img2pdf" role="tabpanel">
+      <div class="panel-header">
+        <h2>Convert Images to PDF</h2>
+        <p>Turn JPG, PNG, or WebP photos and scans into a single printable PDF. Reorder images as needed.</p>
+      </div>
+
+      <div class="dropzone" id="drop-img2pdf" tabindex="0" role="button" aria-label="Drop image files here or click to browse">
+        <input type="file" id="input-img2pdf" accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp" multiple hidden />
+        <div class="drop-icon">🖼️</div>
+        <div class="drop-title">Drop JPG, PNG, or WebP images or <span>browse</span></div>
+        <div class="drop-hint">Great for receipts, homework scans, and photo packets</div>
+      </div>
+
+      <ul class="file-list" id="list-img2pdf"></ul>
+
+      <div class="options-grid" id="img2pdf-options">
+        <div class="field">
+          <label for="img2pdf-size">Page size</label>
+          <select id="img2pdf-size">
+            <option value="fit">Fit to image (no crop)</option>
+            <option value="letter">US Letter (8.5 × 11 in)</option>
+            <option value="a4">A4 (210 × 297 mm)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="img2pdf-margin">Margin (pt)</label>
+          <select id="img2pdf-margin">
+            <option value="0">None (0 pt)</option>
+            <option value="18" selected>Small (18 pt)</option>
+            <option value="36">Medium (36 pt)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="img2pdf-filename">Output name</label>
+          <input type="text" id="img2pdf-filename" value="images.pdf" placeholder="images.pdf" />
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <div></div>
+        <div class="action-buttons">
+          <button class="btn btn-secondary" id="clear-img2pdf" type="button" hidden>Clear</button>
+          <button class="btn btn-primary" id="run-img2pdf" type="button" disabled>Create &amp; Download PDF</button>
+        </div>
+      </div>
+      <div class="status-msg" id="status-img2pdf" aria-live="polite"></div>
+    </section>
+
+    <!-- Tool Panel: Compress Images -->
+    <section class="tool-panel" id="panel-compress" role="tabpanel">
+      <div class="panel-header">
+        <h2>Compress &amp; Convert Images</h2>
+        <p>Shrink photo file sizes for email, websites, and uploads. Batch process JPG, PNG, and WebP locally.</p>
+      </div>
+
+      <div class="dropzone" id="drop-compress" tabindex="0" role="button" aria-label="Drop images to compress or click to browse">
+        <input type="file" id="input-compress" accept="image/png,image/jpeg,image/webp,.png,.jpg,.jpeg,.webp" multiple hidden />
+        <div class="drop-icon">⚡</div>
+        <div class="drop-title">Drop images here or <span>browse</span></div>
+        <div class="drop-hint">Instant live size comparison · Batch download supported</div>
+      </div>
+
+      <div class="options-grid">
+        <div class="field">
+          <label for="compress-format">Output format</label>
+          <select id="compress-format">
+            <option value="image/webp" selected>WebP (smallest size)</option>
+            <option value="image/jpeg">JPEG (best compatibility)</option>
+            <option value="image/png">PNG (lossless)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="compress-quality">Quality: <span id="compress-quality-val">78%</span></label>
+          <input type="range" id="compress-quality" min="15" max="100" value="78" />
+        </div>
+        <div class="field">
+          <label for="compress-maxwidth">Max width (px)</label>
+          <select id="compress-maxwidth">
+            <option value="0" selected>Keep original width</option>
+            <option value="1920">1920 px (HD)</option>
+            <option value="1280">1280 px (Web)</option>
+            <option value="800">800 px (Email / Small)</option>
+          </select>
+        </div>
+      </div>
+
+      <ul class="file-list" id="list-compress"></ul>
+
+      <div class="action-bar">
+        <div id="compress-summary" class="summary-text"></div>
+        <div class="action-buttons">
+          <button class="btn btn-secondary" id="clear-compress" type="button" hidden>Clear</button>
+          <button class="btn btn-primary" id="run-compress" type="button" disabled>Compress &amp; Download All</button>
+        </div>
+      </div>
+      <div class="status-msg" id="status-compress" aria-live="polite"></div>
+    </section>
+
+    <!-- Subtle Sponsor / Ad Slot -->
+    <aside class="sponsor-slot" id="sponsor-slot" aria-label="Sponsored">
+      <div class="sponsor-badge" id="sponsor-label">Support ZeroUpload</div>
+      <div class="sponsor-body">
+        <strong id="sponsor-headline">Like having free, private file tools with zero upload limits?</strong>
+        <p id="sponsor-desc">ZeroUpload has no paywalls or tracking. Support future tools on Ko-fi, or swap this slot in config.js for a sponsor or ad network.</p>
+      </div>
+      <a class="sponsor-cta" id="sponsor-cta" href="https://ko-fi.com/cookie56744" target="_blank" rel="noopener noreferrer">Support on Ko-fi</a>
+    </aside>
+
+    <!-- Value / Trust Section (helps SEO & user confidence) -->
+    <section class="features-grid" aria-label="Why use ZeroUpload">
+      <div class="feature-card">
+        <h3>Zero Uploads</h3>
+        <p>Every PDF and image is processed inside your own browser memory. Nothing is sent to a remote server.</p>
+      </div>
+      <div class="feature-card">
+        <h3>No Limits or Watermarks</h3>
+        <p>No daily quotas, no forced account sign-ups, and no watermarks stamped on your finished documents.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Works Anywhere</h3>
+        <p>Runs on desktop, laptop, Chromebook, tablet, or phone—and even keeps working offline once loaded.</p>
+      </div>
+    </section>
+    <section class="faq-section" aria-label="Frequently asked questions">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>Are my PDFs uploaded to a server when merging?</h3>
+        <p>No. ZeroUpload merges PDFs directly inside your browser memory using client-side JavaScript. Your files never leave your device.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is there a file size limit or daily limit?</h3>
+        <p>There are no artificial limits, watermarks, or account sign-ups. Very large PDFs depend only on your device's available memory.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I reorder PDFs before merging?</h3>
+        <p>Yes. Add two or more PDFs and use the up and down arrow buttons to put them in the exact order you want before clicking Merge & Download PDF.</p>
+      </div>
+    </section>
+
+    <nav class="seo-links" aria-label="Dedicated tool pages">
+      <a href="index.html">All Tools</a>
+      <a href="merge-pdf.html" aria-current="page">Merge PDF</a>
+      <a href="split-pdf.html">Split PDF</a>
+      <a href="images-to-pdf.html">Images to PDF</a>
+      <a href="compress-image.html">Compress Images</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer" id="monetize-info">
+    <div class="container footer-inner">
+      <div>
+        <strong>ZeroUpload</strong> — Free, open, client-side PDF &amp; image utilities.
+        <p class="footer-note">Built to run at $0/month on static hosting (Cloudflare Pages, GitHub Pages, or Vercel).</p>
+      </div>
+      <div class="footer-links">
+        <a id="footer-tip-link" href="#" target="_blank" rel="noopener noreferrer">Support this free tool</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification shown after a successful download -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span id="toast-text">Done!</span>
+    <a id="toast-tip-link" href="#" target="_blank" rel="noopener noreferrer">Tip ☕</a>
+  </div>
+
+  <!-- pdf-lib loaded from CDN (no backend, no build step required) -->
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js" defer></script>
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
+
